@@ -1,422 +1,506 @@
-[   {"title": "What Really Makes Logic Constructive?",
-"talk_link": "https://www.youtube.com/watch?v=fzjJLHKq_0s&list=PLXlinOq24a9S0ih4g-7QDPUDPN5shidge&index=62&t=10s",
-"author": "Valeria de Paiva",
-"date": "Mar 2026",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Talk at Chapman University OCIE Seminar Series"},
-      
- {"title": "Why Types Need Categories",
-"talk_link": "https://www.youtube.com/watch?v=HVMxSbJPr4g",
-"author": "Valeria de Paiva and Pedro Abreu",
-"date": "29 Jan 2026",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Podcast Type Theory Forall-- Category Theory and Inclusivity"}, 
-      
-      {"title": "Lambda-calculi for Logics",
-"talk_link": "https://www.cs.uoregon.edu/research/summerschool/summer25/_videos/Depaiva1-1.mp4",
-"author": "Valeria de Paiva",
-"date": "23 June 2025",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Lecture course at Oregon Programming Languages Summer School (part 1)."},  
-      
-      {"title": "Three prototypes: Parmesan, MathGloss and MathAnnotator",
-"talk_link": "https://www.youtube.com/watch?v=l9RbBSxjCso",
-"author": "Valeria de Paiva and Lucy Horowitz",
-"date": "15 July 2024",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "HIM demo."},
-      
-      {"title": "Dialectica Categories for All",
-"talk_link": "https://www.youtube.com/watch?v=Pxw82nchrS4",
-"author": "Valeria de Paiva",
-"date": "8 July 2024",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "HIM math talk."},
-
-      {"title": "AI Tools for Better Math",
-"talk_link": "https://www.youtube.com/watch?v=C7NBGlJb2DQ",
-"author": "Valeria de Paiva",
-"date": "13 June 2024",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "HIM NLP talk."},
-      
-      {"title": "Network Mathematics for All",
-"talk_link": "https://www.youtube.com/watch?v=Wiwm872T1Yk&list=PLhgq-BqyZ7i7oExXDr22w8lNdIC3tcRRW",
-"author": "Valeria de Paiva",
-"date": "14 May 2024",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Topos/Chapman Workshop, at Chapman."},
-
-      {"title": "Problemas em Lógica: quais, como e por que?",
-"talk_link": "https://www.youtube.com/watch?v=h4IC4wvHxDQ",
-"author": "Valeria de Paiva",
-"date": "24 March 2024",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Problemas: quais a lógica dá conta de resolver e como encontrá-los? SOL online."},
- 
- {"title": "Women in Logic Online: Network Mathematics",
-"talk_link": "https://www.youtube.com/watch?v=SE5vIeBEGWI",
-"author": "Valeria de Paiva",
-"date": "20 March 2024",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "First Women in Logic Online."},
- 
-   
-   {"title": "World Logic Day 2021",
-"talk_link": "https://www.youtube.com/watch?v=P9Q0FeV2jX4",
-"author": "Valeria de Paiva",
-"date": "14 January 2021",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "2 min video for DLMPST's celebration of  World Logic Day 2021."},
-
-   {"title": "Network Mathematics for Beginners",
-"talk_link": "https://www.youtube.com/watch?v=DAuB6F90KtQ",
-"author": "Valeria de Paiva",
-"date": "October 2023",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-      "description": "Talk at the Berkeley Seminar of the Topos Institute."},
-
-  {"title": "War Time Proofs and futuristic programs",
-"talk_link": "https://www.youtube.com/watch?v=4_6uboxUYR8",
-"author": "Valeria de Paiva",
-"date": "September 2023",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-      "description": "Talk at the last(?) Strange Loop, St. Louis, MO, 2023, track Papers We Love."},
- 
-
- {"title": "Dialectica categories and doctrines",
-"talk_link": "https://www.youtube.com/watch?v=POgKXA2Eljk&list=PLu4STGsfbix9vBUvLDbti64_3hIsoK0-R&index=14",
-"author": "Valeria de Paiva",
-"date": "June 2023",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-      "description": "Talk at the Workshop on Doctrines and Fibrations, Padova, Italy, celebrating Bill Lawvere (1935-2023)."},
-
- {"title": "Dialectica and Godel Doctrines",
-"talk_link": "https://www.youtube.com/watch?v=vSn7xOrfd9g",
-"author": "Valeria de Paiva",
-"date": "March 2023",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-      "description": "Talk at the 2nd Brazilian Meeting of Category Theory, starts  3:30 min into the recording."},
- 
-  {"title": "Dialectica Comonoids",
-"talk_link": "https://www.youtube.com/watch?v=Pu3z-ZH0Ksw",
-"author": "Valeria de Paiva",
-"date": "February 2023",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-      "description": "A talk at the University of Denver Algebra and Logic Seminar. Thanks, Charlotte for the invitation!"},
-          
-         {"title": "Dialectica Categorical Constructions",
-"talk_link": "https://www.youtube.com/watch?v=Ss7ndVHAbsQ&t=13s",
-"author": "Valeria de Paiva",
-"date": "January 2023",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-      "description": "A talk for the AMS Join Meetings in Mathematics JMM2023. The talk wasn't given at Boston, thanks Charlotte Aten for stepping in for me!"},
- 
-       {"title": "Tutorial: Constructive Modalities",
-"talk_link": "https://www.youtube.com/watch?v=hbf-tGjxRQQ",
-"author": "Valeria de Paiva",
-"date": "24 June 2022",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-      "description": "A tutorial about constructive modal logics based on Curry-Howard, for AAL."},
- 
-  {"title": "Conversa com +1café",
-"talk_link": "https://www.youtube.com/watch?v=SWOqp9jUObE",
-"author": "Valeria de Paiva",
-"date": "21 June 2022",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "A chat about math and industry, in Portuguese."},
-
- 
-       {"title": "Going Without: A Linear Modality and FP",
-"talk_link": "https://www.youtube.com/watch?v=7uTsihTketw",
-"author": "Valeria de Paiva",
-"date": "April 2022",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
- "description": "Invited talk at MSFP (Mathematically Structured Functional Programming)."},
-
-         
-       {"title": "Dialectica e os Problemas de Kolmogorov-Veloso",
-"talk_link": "https://www.youtube.com/watch?v=7pVo-VlJQHI&t=8s",
-"author": "Valeria de Paiva",
-"date": "21 March 2022",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Talk for Carolina Blasio Day 2022 (in Portuguese)."
-},
- 
-      {"title": "Dialectica Petri Nets",
-"talk_link": "https://www.youtube.com/watch?v=xysbkS3Jx24",
-"date": "8 March 2022",
-"author": "Valeria de Paiva",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "This talk describes  joint work with Elena di Lavore and Wilmer Leal on Dialectica Petri Nets."},
- 
-          
-          {"title": "Lógicas Brasileiras",
-"talk_link": "https://www.youtube.com/watch?v=hp0XVQnqH68&t=321s",
-"author": "Gisele Secco, Valeria de Paiva, Elaine Pimentel",
-"date": "Feb 15, 2022",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Friendship+collaborative work, for Logica MX, thanks Maria!"},
-         
-          {"title": "Blog Logic ForAll",
-"talk_link": "https://www.youtube.com/watch?v=9rutlr3b0qg",
-"author": "Valeria de Paiva, Elaine Pimentel",
-"date": "Feb 15, 2022",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "SBL (Sociedade Brasileira de Logica) short video."},
-
-
-    {
+[
+  {
+    "title": "What Really Makes Logic Constructive?",
+    "talk_link": "https://www.youtube.com/watch?v=fzjJLHKq_0s&list=PLXlinOq24a9S0ih4g-7QDPUDPN5shidge&index=62&t=10s",
+    "author": "Valeria de Paiva",
+    "date": "Mar 2026",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Talk at Chapman University OCIE Seminar Series"
+  },
+  {
+    "title": "Why Types Need Categories",
+    "talk_link": "https://www.youtube.com/watch?v=HVMxSbJPr4g",
+    "author": "Valeria de Paiva and Pedro Abreu",
+    "date": "29 Jan 2026",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Podcast Type Theory Forall-- Category Theory and Inclusivity"
+  },
+  {
+    "title": "Lambda-calculi for Logics",
+    "talk_link": "https://www.cs.uoregon.edu/research/summerschool/summer25/_videos/Depaiva1-1.mp4",
+    "author": "Valeria de Paiva",
+    "date": "23 June 2025",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Lecture 1 of 3, Oregon Programming Languages Summer School, University of Oregon."
+  },
+  {
+    "title": "Three prototypes: Parmesan, MathGloss and MathAnnotator",
+    "talk_link": "https://www.youtube.com/watch?v=l9RbBSxjCso",
+    "author": "Valeria de Paiva and Lucy Horowitz",
+    "date": "15 July 2024",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "HIM demo."
+  },
+  {
+    "title": "Dialectica Categories for All",
+    "talk_link": "https://www.youtube.com/watch?v=Pxw82nchrS4",
+    "author": "Valeria de Paiva",
+    "date": "8 July 2024",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "HIM math talk."
+  },
+  {
+    "title": "AI tools for Better Math",
+    "talk_link": "https://www.youtube.com/watch?v=C7NBGlJb2DQ",
+    "author": "Valeria de Paiva",
+    "date": "11 June 2024",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Trimester seminar, Prospects of Formal Mathematics, Hausdorff Research Institute for Mathematics, Bonn."
+  },
+  {
+    "title": "Network Mathematics for All",
+    "talk_link": "https://www.youtube.com/watch?v=Wiwm872T1Yk&list=PLhgq-BqyZ7i7oExXDr22w8lNdIC3tcRRW",
+    "author": "Valeria de Paiva",
+    "date": "14 May 2024",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Topos/Chapman Workshop, at Chapman."
+  },
+  {
+    "title": "Problemas em Lógica: quais, como e por que?",
+    "talk_link": "https://www.youtube.com/watch?v=h4IC4wvHxDQ",
+    "author": "Valeria de Paiva",
+    "date": "24 March 2024",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Problemas: quais a lógica dá conta de resolver e como encontrá-los? SOL online."
+  },
+  {
+    "title": "Women in Logic Online: Network Mathematics",
+    "talk_link": "https://www.youtube.com/watch?v=SE5vIeBEGWI",
+    "author": "Valeria de Paiva",
+    "date": "20 March 2024",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "First Women in Logic Online."
+  },
+  {
+    "title": "Network Mathematics for Beginners",
+    "talk_link": "https://www.youtube.com/watch?v=DAuB6F90KtQ",
+    "author": "Valeria de Paiva",
+    "date": "October 2023",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Talk at the Berkeley Seminar of the Topos Institute."
+  },
+  {
+    "title": "War Time Proofs and futuristic programs",
+    "talk_link": "https://www.youtube.com/watch?v=4_6uboxUYR8",
+    "author": "Valeria de Paiva",
+    "date": "September 2023",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Talk at the last(?) Strange Loop, St. Louis, MO, 2023, track Papers We Love."
+  },
+  {
+    "title": "Dialectica categories and doctrines",
+    "talk_link": "https://www.youtube.com/watch?v=POgKXA2Eljk&list=PLu4STGsfbix9vBUvLDbti64_3hIsoK0-R&index=14",
+    "author": "Valeria de Paiva",
+    "date": "June 2023",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Talk at the Workshop on Doctrines and Fibrations, Padova, Italy, celebrating Bill Lawvere (1935-2023)."
+  },
+  {
+    "title": "Dialectica and Godel Doctrines",
+    "talk_link": "https://www.youtube.com/watch?v=vSn7xOrfd9g",
+    "author": "Valeria de Paiva",
+    "date": "March 2023",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Talk at the 2nd Brazilian Meeting of Category Theory, starts  3:30 min into the recording."
+  },
+  {
+    "title": "Dialectica Comonoids",
+    "talk_link": "https://www.youtube.com/watch?v=Pu3z-ZH0Ksw",
+    "author": "Valeria de Paiva",
+    "date": "February 2023",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "A talk at the University of Denver Algebra and Logic Seminar. Thanks, Charlotte for the invitation!"
+  },
+  {
+    "title": "Dialectica Categorical Constructions",
+    "talk_link": "https://www.youtube.com/watch?v=Ss7ndVHAbsQ&t=13s",
+    "author": "Valeria de Paiva",
+    "date": "January 2023",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "A talk for the AMS Join Meetings in Mathematics JMM2023. The talk wasn't given at Boston, thanks Charlotte Aten for stepping in for me!"
+  },
+  {
+    "title": "Tutorial: Constructive Modalities",
+    "talk_link": "https://www.youtube.com/watch?v=hbf-tGjxRQQ",
+    "author": "Valeria de Paiva",
+    "date": "24 June 2022",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "A tutorial about constructive modal logics based on Curry-Howard, for AAL."
+  },
+  {
+    "title": "Conversa com +1café",
+    "talk_link": "https://www.youtube.com/watch?v=SWOqp9jUObE",
+    "author": "Valeria de Paiva",
+    "date": "21 June 2022",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "A chat about math and industry, in Portuguese."
+  },
+  {
+    "title": "Going Without: A Linear Modality and FP",
+    "talk_link": "https://www.youtube.com/watch?v=7uTsihTketw",
+    "author": "Valeria de Paiva",
+    "date": "April 2022",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Invited talk at MSFP (Mathematically Structured Functional Programming)."
+  },
+  {
+    "title": "Dialectica e os Problemas de Kolmogorov-Veloso",
+    "talk_link": "https://www.youtube.com/watch?v=7pVo-VlJQHI&t=8s",
+    "author": "Valeria de Paiva",
+    "date": "21 March 2022",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Talk for Carolina Blasio Day 2022 (in Portuguese)."
+  },
+  {
+    "title": "Dialectica Petri Nets",
+    "talk_link": "https://www.youtube.com/watch?v=xysbkS3Jx24",
+    "date": "8 March 2022",
+    "author": "Valeria de Paiva",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "This talk describes  joint work with Elena di Lavore and Wilmer Leal on Dialectica Petri Nets."
+  },
+  {
+    "title": "Lógicas Brasileiras",
+    "talk_link": "https://www.youtube.com/watch?v=hp0XVQnqH68&t=321s",
+    "author": "Gisele Secco, Valeria de Paiva, Elaine Pimentel",
+    "date": "Feb 15, 2022",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Friendship+collaborative work, for Logica MX, thanks Maria!"
+  },
+  {
+    "title": "Blog Logic ForAll",
+    "talk_link": "https://www.youtube.com/watch?v=9rutlr3b0qg",
+    "author": "Valeria de Paiva, Elaine Pimentel",
+    "date": "Feb 15, 2022",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "SBL (Sociedade Brasileira de Logica) short video."
+  },
+  {
     "title": "Natural Language Inference: for humans and machines",
     "talk_link": "https://www.youtube.com/watch?v=zCf99I7VMR0",
     "date": "24 January 2022",
-    "author":"Valeria de Paiva",
+    "author": "Valeria de Paiva",
     "author_image": "valeria-de-paiva.png",
     "author_link": "http://vcvpaiva.github.io/",
     "description": "Inference in Natural Language, Berkeley Seminar."
-},
-    
-
- 
-      {"title": "Categorical Explicit Substitutions",
-"talk_link": "https://www.youtube.com/watch?v=Z_gu1r7LNyc&t=1s",
-"author": "Valeria de Paiva",
-"date": "19 August 2021",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "A categorical model for Explicit Substitutions."},
- 
-       
-         {"title": "Valeria de Paiva: Lógica e Pesquisadora em Inteligência Artificial",
-"talk_link": "https://www.youtube.com/watch?v=_VpbSRsxLbI&t=2s",
-"author": "Valeria de Paiva",
-"date": "Jun 6, 2021",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Emílias Armação em Bits"},
- 
-          {"title": "Dialectica Categories for Friends",
-"talk_link": "https://www.youtube.com/watch?v=hJrJSZlO-Ic&t=1196s",
-"author": "Valeria de Paiva",
-"date": "Jun 6, 2021",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Only ten slides on Dialectica categories."},
- 
-            {"title": "Dialectica and Kolmogorov Problems",
-"talk_link": "https://www.youtube.com/watch?v=LxhOSVoyar8",
-"author": "Valeria de Paiva",
-"date": "27 May 2021",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Talk part of the 'Finding the Right Abstractions' Workshop 2021, Topos Institute."
-},
-      
-
-    {"title": "Entre a cruz e a caldeirinha",
-"talk_link": "https://www.youtube.com/watch?v=_6RYqObUuL0",
-"author": "Valeria de Paiva",
-"date": "11 March 2021",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-     "description": "Talk in Portuguese about my career in NLP, for the colective 'Brasileiras no PLN'."},
- 
-    {"title": "Categorical Models of Explicit Substitutions",
-"talk_link": "https://www.youtube.com/watch?v=w4tTdai9mTg",
-"author": "Valeria de Paiva",
-"date": "11 Feb 2021",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "A talk about categorical models of a calculus of explicit substitutions, University of Brasilia."},
-
- 
-    {"title": "Dialectica Categories: the mathematical version",
-"talk_link": "https://www.youtube.com/watch?v=GRdrN6L3UCc&t=4s",
-"author": "Valeria de Paiva",
-"date": "5 Dec 2020",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "BACAT meet-up"},
- 
-      {"title": "Benchmarking Linear Logic",
-"talk_link": "https://www.youtube.com/watch?v=g4A1q5PDsq8",
-"author": "Valeria de Paiva",
-"date": "November 4, 2020",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "A talk about benchmarking Linear Logic, for the Proof Theory Society."},
- 
-       {"title": "GraphKR Semantic Parsing for Portuguese",
-"talk_link": "https://www.youtube.com/watch?v=lhQP-I2EBB4&t=53s",
-"author": "Valeria de Paiva",
-"date": "1st October 2020",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Graphical Knowledge Representation (GKR) with distributional features (with Crouch and Kalouli)."},
- 
- 
-     {"title": "Relevant Dialectica Categories",
-"talk_link": "https://www.youtube.com/watch?v=HnxUYb4FGzY",
-"author": "Valeria de Paiva",
-"date": "August 2020",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-      "description": "A talk about Dialectica categories for modelling relevant logic at the  MIT Category Theory Seminar."},
- 
-      {"title": "Natural Language Inference for Humans",
-"talk_link": "https://gender.dcs.shef.ac.uk/recordings/ValeriadePaiva-NaturalLanguageInferenceForHumans.mp4",
-"author": "Valeria de Paiva",
-"date": "15 July 2020",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-      "description": "A talk about work on knowledge representation for NLI, for +women@DCS Sheffield."},
-    
-    {"title": "Dialectica Categories for the Lambek Calculus",
-"talk_link": "https://www.youtube.com/watch?v=6mD2UbK2eNc",
-"author": "Valeria de Paiva",
-"date": "26 June 2020",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "A talk about dialectica models of the Lambek calculus for the Logic SuperGroup."},
- 
-    
-    
-    {"title": "Between a rock and a hard place: Structural and Distributional Meaning Representations",
-"talk_link": "https://www.youtube.com/watch?v=O4zSTV-swF0",
-"author": "Valeria de Paiva",
-"date": "Apr 16, 2020",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "A talk about inference in Natural Language, part of the SBL Logicians in Quarentine series."},
-    
-         
-      {"title": "From Pure Algebra to Applied Category Theory: a personal journey",
-"talk_link": "https://www.youtube.com/watch?v=8lQgFI5HmX4&list=PLo4jXE-LdDTSBTsTWp4NL-qAdz7g74gKW&index=10&t=1352s",
-"author": "Valeria de Paiva",
-"date": "27 June 2019",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "A talk about logic and computer science for Encontro Brasileiro de Mulheres Matematicas, IMPA."},
-         
-      {"title": "Tutoria",
-"talk_link": "https://www.youtube.com/watch?v=Zn4Dlt-mfGw&list=PLo4jXE-LdDTSBTsTWp4NL-qAdz7g74gKW&index=17",
-"author": "Jaqueline and Valeria",
-"date": "28 June 2019",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Encontro Brasileiro de Mulheres Matematicas, IMPA (in Portuguese)."},
- 
-  {"title": "Mulheres na Matematica",
-"talk_link": "https://www.youtube.com/watch?v=-mUd7L9eW3o&t=100s",
-"author": "Valeria de Paiva",
-"date": "Jul 3, 2019",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Talk for high school students, in Portuguese"},
- 
-          
-         {"title": "Tribute to Sol Feferman",
-"talk_link": "https://www.youtube.com/watch?v=h8pfsLzWjJY&t=63s",
-"author": "Valeria de Paiva",
-"date": "June, 2016",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "WoLLIC in Puebla, Mexico"},
-         
-         
-      {"title": "Modal Type theory",
-"talk_link": "https://www.youtube.com/watch?v=PNuWDsc3h1A&t=13s",
-"author": "Valeria de Paiva",
-"date": "August 2015",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "NAT@Logic, Natal, Rio Grande do Norte, Brasil"}, 
- 
-     {"title": "Adventures in Searchland",
-"talk_link": "https://www.youtube.com/watch?v=yxkHAQitTdg",
-"author": "Valeria de Paiva",
-"date": "20 July 2009",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "A talk about search and its challenges, PARC Forum."},
- 
- {"title": "Humanidades Digitais",
-"talk_link": "https://www.youtube.com/watch?v=mi6KYFiZ5iM&t=2807s",
-"author": "Valeria de Paiva",
-"date": "July 2020",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Chat about Digital Humanities with Monica Herz, in Portuguese."},
- 
-  {"title": "DI e Projeto Allis",
-"talk_link": "https://www.youtube.com/watch?t=1197&v=mi6KYFiZ5iM",
-"author": "Valeria de Paiva",
-"date": "July 2020",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Chat about the Dept of Informatica DI, in Portuguese."},
-            
- {"title": "Introduction to Category Theory: Lecture 1",
-"talk_link": "https://www.youtube.com/watch?v=pH0haHFiWLU&t=21s",
-"author": "Valeria de Paiva",
-"date": "July 2012",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Introductory course, 5 lectures at NASSLI 2012, Austin, Texas."},
- 
- {"title": "Introduction to Category Theory: Lecture 2",
-"talk_link": "https://www.youtube.com/watch?v=TEO-Qc4a6Qc&t=14s",
-"author": "Valeria de Paiva",
-"date": "July 2012",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Introductory course, 5 lectures at NASSLI 2012, Austin, Texas."},
-            
- {"title": "Introduction to Category Theory: Lecture 3",
-"talk_link": "https://www.youtube.com/watch?v=7X7kV-UoRTU&t=21s",
-"author": "Valeria de Paiva",
-"date": "July 2012",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Introductory course, 5 lectures at NASSLI 2012, Austin, Texas."},
- 
- {"title": "Introduction to Category Theory: Lecture 4",
-"talk_link": "https://www.youtube.com/watch?v=QsaXHsbn4_o&t=33s",
-"author": "Valeria de Paiva",
-"date": "July 2012",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Introductory course, 5 lectures at NASSLI 2012, Austin, Texas."},
- 
- {"title": "Introduction to Category Theory: Lecture 5",
-"talk_link": "https://www.youtube.com/watch?v=zfZOiDr0Mxc&t=81s",
-"author": "Valeria de Paiva",
-"date": "July 2012",
-"author_image": "valeria-de-paiva.png",
-"author_link": "http://vcvpaiva.github.io",
-"description": "Introductory course, 5 lectures at NASSLI 2012, Austin, Texas."}
-    
+  },
+  {
+    "title": "World Logic Day 2021",
+    "talk_link": "https://www.youtube.com/watch?v=P9Q0FeV2jX4",
+    "author": "Valeria de Paiva",
+    "date": "14 January 2021",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "2 min video for DLMPST's celebration of  World Logic Day 2021."
+  },
+  {
+    "title": "Categorical Explicit Substitutions",
+    "talk_link": "https://www.youtube.com/watch?v=Z_gu1r7LNyc&t=1s",
+    "author": "Valeria de Paiva",
+    "date": "19 August 2021",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "A categorical model for Explicit Substitutions."
+  },
+  {
+    "title": "Valeria de Paiva: Lógica e Pesquisadora em Inteligência Artificial",
+    "talk_link": "https://www.youtube.com/watch?v=_VpbSRsxLbI&t=2s",
+    "author": "Valeria de Paiva",
+    "date": "Jun 6, 2021",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Emílias Armação em Bits"
+  },
+  {
+    "title": "Dialectica Categories for Friends",
+    "talk_link": "https://www.youtube.com/watch?v=hJrJSZlO-Ic&t=1196s",
+    "author": "Valeria de Paiva",
+    "date": "Jun 6, 2021",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Only ten slides on Dialectica categories."
+  },
+  {
+    "title": "Dialectica and Kolmogorov Problems",
+    "talk_link": "https://www.youtube.com/watch?v=LxhOSVoyar8",
+    "author": "Valeria de Paiva",
+    "date": "27 May 2021",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Talk part of the 'Finding the Right Abstractions' Workshop 2021, Topos Institute."
+  },
+  {
+    "title": "Entre a cruz e a caldeirinha",
+    "talk_link": "https://www.youtube.com/watch?v=_6RYqObUuL0",
+    "author": "Valeria de Paiva",
+    "date": "11 March 2021",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Talk in Portuguese about my career in NLP, for the colective 'Brasileiras no PLN'."
+  },
+  {
+    "title": "Categorical Models of Explicit Substitutions",
+    "talk_link": "https://www.youtube.com/watch?v=w4tTdai9mTg",
+    "author": "Valeria de Paiva",
+    "date": "11 Feb 2021",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "A talk about categorical models of a calculus of explicit substitutions, University of Brasilia."
+  },
+  {
+    "title": "A semântica nossa de cada dia",
+    "talk_link": "https://www.youtube.com/watch?v=uXVSFl6Vaxw",
+    "author": "Valeria de Paiva",
+    "date": "27 January 2021",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Plenary at the I Encontro Brasileiro em Teoria das Categorias, UFES, Vitória."
+  },
+  {
+    "title": "Constructive Modal and Linear Logics",
+    "talk_link": "http://cs.ioc.ee/lsg/tsem/tsem21/depaiva0212-video.mp4",
+    "author": "Valeria de Paiva",
+    "date": "2 December 2021",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Theory seminar at Tallinn University of Technology."
+  },
+  {
+    "title": "Dialectica Categories: the mathematical version",
+    "talk_link": "https://www.youtube.com/watch?v=GRdrN6L3UCc&t=4s",
+    "author": "Valeria de Paiva",
+    "date": "5 Dec 2020",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "BACAT meet-up"
+  },
+  {
+    "title": "Benchmarking Linear Logic",
+    "talk_link": "https://www.youtube.com/watch?v=g4A1q5PDsq8",
+    "author": "Valeria de Paiva",
+    "date": "November 4, 2020",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "A talk about benchmarking Linear Logic, for the Proof Theory Society."
+  },
+  {
+    "title": "GraphKR Semantic Parsing for Portuguese",
+    "talk_link": "https://www.youtube.com/watch?v=lhQP-I2EBB4&t=53s",
+    "author": "Valeria de Paiva",
+    "date": "1st October 2020",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Graphical Knowledge Representation (GKR) with distributional features (with Crouch and Kalouli)."
+  },
+  {
+    "title": "Relevant Dialectica Categories",
+    "talk_link": "https://www.youtube.com/watch?v=HnxUYb4FGzY",
+    "author": "Valeria de Paiva",
+    "date": "August 2020",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "A talk about Dialectica categories for modelling relevant logic at the  MIT Category Theory Seminar."
+  },
+  {
+    "title": "Natural Language Inference for Humans",
+    "talk_link": "https://gender.dcs.shef.ac.uk/recordings/ValeriadePaiva-NaturalLanguageInferenceForHumans.mp4",
+    "author": "Valeria de Paiva",
+    "date": "15 July 2020",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "A talk about work on knowledge representation for NLI, for +women@DCS Sheffield."
+  },
+  {
+    "title": "Dialectica Categories for the Lambek Calculus",
+    "talk_link": "https://www.youtube.com/watch?v=6mD2UbK2eNc",
+    "author": "Valeria de Paiva",
+    "date": "26 June 2020",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "A talk about dialectica models of the Lambek calculus for the Logic SuperGroup."
+  },
+  {
+    "title": "Between a rock and a hard place: Structural and Distributional Meaning Representations",
+    "talk_link": "https://www.youtube.com/watch?v=O4zSTV-swF0",
+    "author": "Valeria de Paiva",
+    "date": "Apr 16, 2020",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "A talk about inference in Natural Language, part of the SBL Logicians in Quarentine series."
+  },
+  {
+    "title": "Humanidades Digitais",
+    "talk_link": "https://www.youtube.com/watch?v=mi6KYFiZ5iM&t=2807s",
+    "author": "Valeria de Paiva",
+    "date": "July 2020",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Chat about Digital Humanities with Monica Herz, in Portuguese."
+  },
+  {
+    "title": "DI e Projeto Allis",
+    "talk_link": "https://www.youtube.com/watch?t=1197&v=mi6KYFiZ5iM",
+    "author": "Valeria de Paiva",
+    "date": "July 2020",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Chat about the Dept of Informatica DI, in Portuguese."
+  },
+  {
+    "title": "From Pure Algebra to Applied Category Theory: a personal journey",
+    "talk_link": "https://www.youtube.com/watch?v=8lQgFI5HmX4&list=PLo4jXE-LdDTSBTsTWp4NL-qAdz7g74gKW&index=10&t=1352s",
+    "author": "Valeria de Paiva",
+    "date": "27 June 2019",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "A talk about logic and computer science for Encontro Brasileiro de Mulheres Matematicas, IMPA."
+  },
+  {
+    "title": "Tutoria",
+    "talk_link": "https://www.youtube.com/watch?v=Zn4Dlt-mfGw&list=PLo4jXE-LdDTSBTsTWp4NL-qAdz7g74gKW&index=17",
+    "author": "Jaqueline and Valeria",
+    "date": "28 June 2019",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Encontro Brasileiro de Mulheres Matematicas, IMPA (in Portuguese)."
+  },
+  {
+    "title": "Mulheres na Matematica",
+    "talk_link": "https://www.youtube.com/watch?v=-mUd7L9eW3o&t=100s",
+    "author": "Valeria de Paiva",
+    "date": "Jul 3, 2019",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Talk for high school students, in Portuguese"
+  },
+  {
+    "title": "Tribute to Sol Feferman",
+    "talk_link": "https://www.youtube.com/watch?v=h8pfsLzWjJY&t=63s",
+    "author": "Valeria de Paiva",
+    "date": "June, 2016",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "WoLLIC in Puebla, Mexico"
+  },
+  {
+    "title": "Modal Type theory",
+    "talk_link": "https://www.youtube.com/watch?v=PNuWDsc3h1A&t=13s",
+    "author": "Valeria de Paiva",
+    "date": "August 2015",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "NAT@Logic, Natal, Rio Grande do Norte, Brasil"
+  },
+  {
+    "title": "Introduction to Category Theory: Lecture 1",
+    "talk_link": "https://www.youtube.com/watch?v=pH0haHFiWLU&t=21s",
+    "author": "Valeria de Paiva",
+    "date": "July 2012",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Introductory course, 5 lectures at NASSLI 2012, Austin, Texas."
+  },
+  {
+    "title": "Introduction to Category Theory: Lecture 2",
+    "talk_link": "https://www.youtube.com/watch?v=TEO-Qc4a6Qc&t=14s",
+    "author": "Valeria de Paiva",
+    "date": "July 2012",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Introductory course, 5 lectures at NASSLI 2012, Austin, Texas."
+  },
+  {
+    "title": "Introduction to Category Theory: Lecture 3",
+    "talk_link": "https://www.youtube.com/watch?v=7X7kV-UoRTU&t=21s",
+    "author": "Valeria de Paiva",
+    "date": "July 2012",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Introductory course, 5 lectures at NASSLI 2012, Austin, Texas."
+  },
+  {
+    "title": "Introduction to Category Theory: Lecture 4",
+    "talk_link": "https://www.youtube.com/watch?v=QsaXHsbn4_o&t=33s",
+    "author": "Valeria de Paiva",
+    "date": "July 2012",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Introductory course, 5 lectures at NASSLI 2012, Austin, Texas."
+  },
+  {
+    "title": "Introduction to Category Theory: Lecture 5",
+    "talk_link": "https://www.youtube.com/watch?v=zfZOiDr0Mxc&t=81s",
+    "author": "Valeria de Paiva",
+    "date": "July 2012",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Introductory course, 5 lectures at NASSLI 2012, Austin, Texas."
+  },
+  {
+    "title": "Adventures in Searchland",
+    "talk_link": "https://www.youtube.com/watch?v=yxkHAQitTdg",
+    "author": "Valeria de Paiva",
+    "date": "20 July 2009",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "A talk about search and its challenges, PARC Forum."
+  },
+  {
+    "title": "Problems, Proofs, and the Shape of Mathematics",
+    "talk_link": "https://youtube.com/live/a45xOivMEF0",
+    "author": "Valeria de Paiva",
+    "date": "28 May 2026",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Joint work with Samuel G. da Silva. III Encontro Brasileiro de Teoria de Categorias, UFJF, Juiz de Fora; conference stream for 28 May."
+  },
+  {
+    "title": "Logic, AI, and the Mathematics We Want to Build",
+    "talk_link": "https://drive.google.com/file/d/1gUc60zVN9QbjVUdT-LLcUYeeLIVVPWCY/view",
+    "author": "Valeria de Paiva",
+    "date": "14 October 2026",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Opening talk of the interdisciplinary seminar series AI through the Looking Glass, University of Potsdam and TU Berlin, with the Leibniz Society."
+  },
+  {
+    "title": "Lambda-calculi for Logics",
+    "talk_link": "https://www.cs.uoregon.edu/research/summerschool/summer25/_videos/Depaiva2-1.mp4",
+    "author": "Valeria de Paiva",
+    "date": "24 June 2025",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Lecture 2 of 3, Oregon Programming Languages Summer School, University of Oregon."
+  },
+  {
+    "title": "Lambda-calculi for Logics",
+    "talk_link": "https://www.cs.uoregon.edu/research/summerschool/summer25/_videos/Depaiva3-1.mp4",
+    "author": "Valeria de Paiva",
+    "date": "25 June 2025",
+    "author_image": "valeria-de-paiva.png",
+    "author_link": "http://vcvpaiva.github.io",
+    "description": "Lecture 3 of 3, Oregon Programming Languages Summer School, University of Oregon."
+  }
 ]
